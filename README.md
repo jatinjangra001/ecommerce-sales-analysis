@@ -2,6 +2,8 @@
 
 ## Dashboard preview
 
+![Dashboard preview](dashboard_preview.png)
+
 ![Monthly revenue](monthly_revenue.png)
 
 ![Top countries by revenue](top_countries.png)
@@ -37,7 +39,7 @@ Loaded 541,909 raw transaction lines. Removed cancellations (invoice numbers sta
 
 ## Files
 - monthly_summary.csv, country_summary.csv, top_products.csv
-- monthly_revenue.png, top_countries.png
+- dashboard_preview.png, monthly_revenue.png, top_countries.png
 - ecommerce_sales_dashboard.xlsx (KPI, monthly, country and product sheets with charts)
 - queries.sql (10 business questions)
 - kpis.json
