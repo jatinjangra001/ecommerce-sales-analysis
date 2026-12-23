@@ -1,5 +1,19 @@
 # E-commerce Sales Analysis
 
+## Dashboard preview
+
+![Monthly revenue](monthly_revenue.png)
+
+![Top countries by revenue](top_countries.png)
+
+## Key findings
+
+- Revenue: GBP 10.67 million
+- Orders: 19,960
+- Average order value: GBP 534.40
+- UK share of revenue: 84.6 percent
+- Repeat customers: 65.6 percent
+
 ## Problem
 A UK online gift retailer needs to know where revenue comes from, which products and countries drive sales, how order value moves by month, and how concentrated revenue is among repeat customers.
 
@@ -12,7 +26,7 @@ Python (pandas, matplotlib, openpyxl), SQL, Excel.
 ## Method
 Loaded 541,909 raw transaction lines. Removed cancellations (invoice numbers starting with C, 9,288 lines), non-positive quantity or price, and invalid dates. Clean data: 530,104 lines, 1 Dec 2010 to 9 Dec 2011. Revenue equals Quantity multiplied by UnitPrice, in GBP.
 
-## Key findings (computed from the data)
+## Detailed findings (computed from the data)
 - Total revenue: GBP 10,666,685 across 19,960 orders, 4,338 identified customers, 38 countries, 5,588,376 units.
 - Average order value: GBP 534.40. This is high because many customers are wholesalers.
 - United Kingdom drives 84.6 percent of revenue, so growth outside the UK is the biggest expansion lever.
@@ -22,8 +36,8 @@ Loaded 541,909 raw transaction lines. Removed cancellations (invoice numbers sta
 - 24.9 percent of clean lines have no CustomerID, limiting customer-level analysis.
 
 ## Files
-- data/monthly_summary.csv, data/country_summary.csv, data/top_products.csv, data/customer_summary_top100.csv
-- charts/monthly_revenue.png, charts/top_countries.png
+- monthly_summary.csv, country_summary.csv, top_products.csv
+- monthly_revenue.png, top_countries.png
 - ecommerce_sales_dashboard.xlsx (KPI, monthly, country and product sheets with charts)
 - queries.sql (10 business questions)
 - kpis.json
