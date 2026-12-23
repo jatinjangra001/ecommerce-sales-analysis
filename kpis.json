@@ -1,0 +1,22 @@
+{
+  "raw_rows": 541909,
+  "clean_rows": 530104,
+  "cancel_rows": 9288,
+  "date_min": "2010-12-01",
+  "date_max": "2011-12-09",
+  "revenue": 10666684.544,
+  "orders": 19960,
+  "customers": 4338,
+  "countries": 38,
+  "aov": 534.403033266533,
+  "units": 5588376,
+  "missing_customer_pct": 24.942275478019408,
+  "top_country": "United Kingdom",
+  "top_country_share": 84.61131522893568,
+  "top_product": "DOTCOM POSTAGE",
+  "top_product_revenue": 206248.77,
+  "best_month": "2011-11",
+  "best_month_revenue": 1509496.33,
+  "repeat_customer_pct": 65.58321807284463,
+  "top10_customer_share": 17.261881248972173
+}
